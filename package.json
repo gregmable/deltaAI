@@ -1,0 +1,9 @@
+{
+  "name": "delta-agent-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local web app launcher for Delta custom agents",
+  "scripts": {
+    "start": "node web/server.js"
+  }
+}

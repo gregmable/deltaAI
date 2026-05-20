@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Delta Agent Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">Personal Travel Workspace</p>
+        <h1>Delta Agent Hub</h1>
+        <p class="lead">
+          One place to route requests across your Delta specialists for SkyMiles, rebooking,
+          and Sky Club access.
+        </p>
+      </header>
+
+      <section class="grid" aria-label="Agent cards">
+        <article class="card">
+          <h2>Delta SkyMiles Expert</h2>
+          <p>Primary account and itinerary specialist.</p>
+          <ul>
+            <li>Trip summaries and account checks</li>
+            <li>Delegates to SkyMiles and Sky Club subagents</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>Delta Rebooking Specialist</h2>
+          <p>Schedule change and alternate-flight decision engine.</p>
+          <ul>
+            <li>Ranks options by risk, timing, and cost</li>
+            <li>Produces primary and fallback choices</li>
+          </ul>
+        </article>
+
+        <article class="card accent">
+          <h2>Sky Club Access Subagent</h2>
+          <p>Sky Club locations, pass tracking, and card access rules.</p>
+          <ul>
+            <li>Airport and terminal club availability</li>
+            <li>Delta Amex access and pass-expiration checks</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>SkyMiles Balance/Rules Subagent</h2>
+          <p>Mileage balance interpretation and earning logic.</p>
+          <ul>
+            <li>Miles, MQD, and Medallion guidance</li>
+            <li>Action plan to increase earnings</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h3>Quick Prompt Builder</h3>
+        <p class="hint">Start the local app server first, then open the web app URL.</p>
+        <div class="actions top-actions">
+          <button id="runLocalApp" type="button">Run Local App</button>
+          <button id="openLocalUrl" class="ghost" type="button">Open http://localhost:4173</button>
+        </div>
+        <label for="goal">Your request</label>
+        <textarea id="goal" rows="4" placeholder="Example: Compare my rebook options for DTW to LAX and tell me if my Delta Amex gets me Sky Club access at both airports."></textarea>
+
+        <div class="actions">
+          <button id="copyPrompt" type="button">Copy Prompt</button>
+          <button id="clearPrompt" class="ghost" type="button">Clear</button>
+        </div>
+        <p id="status" class="status" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
